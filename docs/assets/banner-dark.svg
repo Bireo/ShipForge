@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 190" width="1100" height="190" role="img" aria-label="ShipForge — Windows Multi-Framework Build, Split Packaging and Multi-Host Release Studio">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#0E1729"/>
+      <stop offset="100%" stop-color="#0A1322"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="14%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="88%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="border-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#2563EB" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.80"/>
+    </linearGradient>
+    <linearGradient id="cube-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="cube-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="cube-core" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#94A3B8" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="1" y="1" width="1098" height="188" rx="14" fill="url(#bg-dark)"/>
+  <rect x="1" y="1" width="1098" height="188" rx="14" fill="url(#grid-dark)"/>
+  <rect x="1" y="1" width="1098" height="188" rx="14" fill="url(#glow-blue)"/>
+  <rect x="1" y="1" width="1098" height="188" rx="14" fill="url(#glow-cyan)"/>
+  <rect x="1" y="1" width="1098" height="188" rx="14" fill="none" stroke="url(#border-dark)" stroke-width="1.2"/>
+
+  <!-- Top accent hairline -->
+  <rect x="28" y="1" width="160" height="2" rx="1" fill="#0EA5E9" opacity="0.85"/>
+
+  <!-- Right studio blueprint geometry -->
+  <g opacity="0.22" stroke="#38BDF8" fill="none">
+    <circle cx="988" cy="95" r="64" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="988" cy="95" r="42" stroke-width="1" stroke="#2563EB"/>
+    <line x1="904" y1="95" x2="1072" y2="95" stroke-width="0.9"/>
+    <line x1="988" y1="22" x2="988" y2="168" stroke-width="0.9"/>
+  </g>
+  <!-- Pipeline node ticks on right -->
+  <g transform="translate(864, 134)" font-family="'Cascadia Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">
+    <rect x="0" y="0" width="198" height="26" rx="6" fill="#0F172A" fill-opacity="0.72" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="14" cy="13" r="3" fill="#0EA5E9"/>
+    <text x="25" y="16.5" letter-spacing="0.4">BUILD · VERIFY · SHIP</text>
+  </g>
+
+  <!-- Forged Studio Mark -->
+  <g transform="translate(38, 43)">
+    <rect x="0" y="0" width="104" height="104" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.4"/>
+    <circle cx="52" cy="52" r="38" fill="none" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="4 5"/>
+    <!-- Isometric forged package -->
+    <g transform="translate(52, 53)">
+      <path d="M -27 -7 L -2 7 L -2 33 L -27 19 Z" fill="url(#cube-left)" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M 27 -7 L 2 7 L 2 33 L 27 19 Z" fill="#172554" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M 8 10 L 22 2 L 22 9 L 8 17 Z" fill="#0EA5E9"/>
+      <path d="M 0 -33 L 27 -17 L 17 -11 L 0 -21 L -17 -11 L -27 -17 Z" fill="url(#cube-top)"/>
+      <path d="M 0 -18 L 15 -9 L 0 0 L -15 -9 Z" fill="url(#cube-core)"/>
+    </g>
+  </g>
+
+  <!-- Typography -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', Helvetica, Arial, sans-serif">
+    <text x="168" y="80" fill="#F8FAFC" font-size="38" font-weight="700" letter-spacing="-0.8">ShipForge</text>
+    <line x1="364" y1="53" x2="364" y2="82" stroke="#334155" stroke-width="1.5"/>
+    <text x="380" y="77" fill="#93C5FD" font-size="22" font-weight="600" letter-spacing="1.2">轻筑</text>
+    <text x="168" y="109" fill="#94A3B8" font-size="14.5" font-weight="400">Windows Local Multi-Framework Build, Split Packaging &amp; Multi-Host Release Studio</text>
+  </g>
+
+  <!-- Top-right platform tag -->
+  <g font-family="'Cascadia Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7DD3FC">
+    <text x="1062" y="42" text-anchor="end" letter-spacing="0.8">WINDOWS x64 · TAURI v2 + RUST</text>
+  </g>
+
+  <!-- Telemetry Chips -->
+  <g transform="translate(168, 132)" font-family="'Cascadia Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">
+    <!-- Chip 1 -->
+    <rect x="0" y="0" width="214" height="28" rx="6" fill="#0F1D36" stroke="#1D4ED8" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="14" cy="14" r="3.2" fill="#0EA5E9"/>
+    <text x="25" y="18" fill="#E2E8F0">8 Languages × 8 Packagers</text>
+
+    <!-- Chip 2 -->
+    <rect x="226" y="0" width="146" height="28" rx="6" fill="#0F1D36" stroke="#1D4ED8" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="240" cy="14" r="3.2" fill="#3B82F6"/>
+    <text x="251" y="18" fill="#E2E8F0">Atomic Rollback</text>
+
+    <!-- Chip 3 -->
+    <rect x="384" y="0" width="212" height="28" rx="6" fill="#0F1D36" stroke="#1D4ED8" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="398" cy="14" r="3.2" fill="#38BDF8"/>
+    <text x="409" y="18" fill="#E2E8F0">DPAPI Multi-Host Release</text>
+  </g>
+</svg>

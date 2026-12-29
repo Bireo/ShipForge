@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Website & Interactive Preview
+    url: https://bireo.github.io/ShipForge/
+    about: Browse interactive screenshots, engineering metrics, and download links.
+  - name: GitHub Releases (Installers & SHA256SUMS)
+    url: https://github.com/Bireo/ShipForge/releases
+    about: Download the latest Windows x64 NSIS installer, portable ZIP, and checksums.
+  - name: Changelog
+    url: https://github.com/Bireo/ShipForge/blob/main/CHANGELOG.md
+    about: Check recent bug fixes, channel behavior changes, and release notes.

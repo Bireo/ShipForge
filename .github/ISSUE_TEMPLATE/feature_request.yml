@@ -1,0 +1,43 @@
+name: Feature Request
+description: Propose a new workflow, framework detector, packager, or release host capability
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Target Area
+      options:
+        - Framework / Packager Detection
+        - Preflight & Managed Toolchains
+        - Size Audit & Split Packaging
+        - Multi-Platform Release Publishing
+        - Version Sync & Changelog
+        - Auto-Updater & Preferences
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What concrete release or packaging bottleneck does this solve?
+      placeholder: Describe the manual step or failure mode you hit today.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Behavior
+      description: Describe the expected workflow, CLI/config behavior, or guardrail.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Workarounds or Alternatives Considered
+      description: Optional notes on scripts or tools you currently use for this step.
+    validations:
+      required: false
