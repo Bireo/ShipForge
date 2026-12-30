@@ -88,8 +88,8 @@ flowchart LR
     C --> D["Atomic Version Sync & Build"]
     D --> E["WinHTTP + DPAPI Multi-Host Publish"]
     E --> F["Draft Stage -> Asset Verify -> Atomic Publish"]
-    D -. "Failure / Cancel" .-> R["Transaction Rollback of Unverified Edits\n(Verified Artifacts Kept)"]
-    E -. "Network Fault" .-> R2["Resume Check Without Re-Upload / Hard Stop"]
+    D -.->|"Failure / Cancel"| R["Transaction Rollback of Unverified Edits<br/>(Verified Artifacts Kept)"]
+    E -.->|"Network Fault"| R2["Resume Check Without Re-Upload / Hard Stop"]
 ```
 
 ## Metrics & Local Build
