@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/banner-light.svg" />
-  <img src="docs/assets/banner-light.svg" alt="ShipForge 轻筑 — Windows 本地多框架构建、分包与多平台发布工作台" width="100%" />
-</picture>
+<img src="./docs/assets/hero-banner-dark.png" alt="ShipForge 轻筑 — Windows 本地多框架构建、分包与多平台发布工作台" width="100%" />
 
 **简体中文** · [English](README.en.md)
 

@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/banner-light.svg" />
-  <img src="docs/assets/banner-light.svg" alt="ShipForge — Windows Local Multi-Framework Build, Split Packaging and Multi-Host Release Studio" width="100%" />
-</picture>
+<img src="./docs/assets/hero-banner-dark.png" alt="ShipForge — Windows Local Multi-Framework Build, Split Packaging and Multi-Host Release Studio" width="100%" />
 
 [简体中文](README.md) · **English**
 
